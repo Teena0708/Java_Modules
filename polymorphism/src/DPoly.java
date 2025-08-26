@@ -10,6 +10,7 @@ class B1 extends A1{
     }
 }
 public class DPoly {
+    
 
     public static void main(String[] args) {
         System.out.println("A");
@@ -18,3 +19,4 @@ public class DPoly {
 
     }
 }
+
